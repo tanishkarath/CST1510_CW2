@@ -5,7 +5,7 @@ import requests
 
 # ---- Settings: the only part you change for your own data ----------------
 
-URL = "https://disease.sh/v3/covid-19/countries/""china,russia,canada,united states,india,brazil,australia,kazakhstan,""algeria,saudi arabia,mexico,indonesia,sudan,libya,iran,mongolia,peru,""chad,niger,angola,mali,south africa,colombia,ethiopia,bolivia,mauritania,""egypt,tanzania,nigeria,venezuela,namibia,pakistan,mozambique,turkey,""chile,zambia,myanmar,afghanistan,somalia,ukraine,madagascar,botswana,""kenya,france,thailand,spain,uzbekistan,iraq,paraguay,japan,germany,""vietnam,malaysia,poland,italy,uk"
+URL = "https://disease.sh/v3/covid-19/countries"
 PARAMS = {}
 RECORDS_KEY = None                # the key that holds the list of records (None if the reply is already a list)
 
