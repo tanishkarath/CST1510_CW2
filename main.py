@@ -1,6 +1,8 @@
+from pathlib import Path
 import streamlit as st
 
 from app_model.db import connect_database
+from app_model.records import count_records, load_csv
 from app_model.schema import create_user_table
 from app_model.session import init_session, log_in, log_out
 from app_model.users import get_user, login_user, register_user
@@ -10,8 +12,18 @@ init_session()
 
 conn = connect_database()
 create_user_table(conn)
+try:
+    total = count_records(conn)
+except Exception:
+    total = 0
+
+if total == 0:
+    csv_file = Path(__file__).parent / "DATA" / "raw.csv"
+    if csv_file.exists():
+        load_csv(conn, csv_file)
 
 st.title("CST1510 Data App")
+
 
 if st.session_state["logged_in"]:
     st.success(f"You are logged in as {st.session_state['username']}.")
