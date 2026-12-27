@@ -9,9 +9,10 @@
 
 [Demo Video](https://1drv.ms/v/c/334dc667ea4c940f/IQDIfPQJ0-dcQLPMPBuHZTsjAR_GQIw2UgrKMcqjHTd_1Cc?e=OyjhMD) 
 
+</div>
+
 <img src="docs/screenshot-dashboard.png" alt="Dashboard screenshot" width="800">
 
-</div>
 
 ---
 
