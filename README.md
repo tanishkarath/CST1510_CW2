@@ -9,11 +9,9 @@
 
 [Demo Video](https://1drv.ms/v/c/334dc667ea4c940f/IQDIfPQJ0-dcQLPMPBuHZTsjAR_GQIw2UgrKMcqjHTd_1Cc?e=OyjhMD) 
 
+<img src="docs/Screenshot-dashboard.png" alt="Dashboard screenshot" width="800">
+
 </div>
-
-<img src="docs/screenshot-dashboard.png" alt="Dashboard screenshot" width="800">
-
-
 ---
 
 ## About
@@ -69,7 +67,7 @@ API_KEY = "your-key-here"
 3. Add, edit or delete records.
 4. Open the **Chat AI** page to ask questions about the data.
 
-<img src="docs/screenshot-login.png" alt="Login page" width="400"> <img src="docs/screenshot-chat.png" alt="Chat AI page" width="400">
+<img src="docs/Screenshot-login.png" alt="Login page" width="400"> <img src="docs/Screenshot-chat.png" alt="Chat AI page" width="400">
 
 ## Project Structure
 
