@@ -1,6 +1,6 @@
 <div align="center">
 
-# Project Name
+# CST1510 COVID-19 Web App
 
 **The developed application is a multipage web application that is built using Python, SQLite and Streamlit, the application is used for registering and logging the user into the database and displaying various COVID-19 statistics.**
 
@@ -23,8 +23,8 @@ This application lets users explore and analyze COVID-19 statistics across 231 c
 - **Secure login** – registration and sign-in with bcrypt-hashed passwords
 - **SQLite database** – full CRUD using parameterised queries
 - **Data page** – filters, metrics and charts built with Streamlit
-- **AI chat page** – ask questions about the data using *(name the AI service)*
-- **External data** – fetched and loaded automatically from *(API / CSV / web)*
+- **AI chat page** – ask questions about the data using *(Groq AI)*
+- **External data** – fetched and loaded automatically from *(DATA/raw.csv)*
 
 ## Tech Stack
 
